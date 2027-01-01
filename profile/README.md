@@ -24,7 +24,7 @@
 </tr>
 </table>
 
-From the same night owl: [**hippocrates**](https://github.com/achmdfzn/hippocrates), Next.js security middleware that quietly sends attackers to fake data.
+Also on the desk: [**hippocrates**](https://github.com/Nocturnalabs/hippocrates), Next.js security middleware that quietly sends attackers to fake data.
 
 ## Stay up with us
 
